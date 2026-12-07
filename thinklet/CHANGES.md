@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.2-beta - 2026-12-07
 
 - Adds a manager-only HTML review export including feedback, block settings, local raster images and MP3 files. External resources may require a connection.
 

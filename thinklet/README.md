@@ -10,7 +10,7 @@ A Thinklet is not designed as a graded quiz. It is a compact pedagogical sequenc
 
 ## Status
 
-Version 1.0.1. Supports Moodle 5.2.3 and later in the 5.2 branch, and Moodle 5.3.
+Version 1.0.2-beta. Supports Moodle 5.2.3 and later in the 5.2 branch, and Moodle 5.3.
 
 ## Main features
 
