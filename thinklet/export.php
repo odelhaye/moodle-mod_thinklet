@@ -37,7 +37,7 @@ $blocks = $DB->get_records('thinklet_blocks', ['thinkletid' => $thinklet->id], '
 $fs = get_file_storage();
 $missingfiles = false;
 
-// Only embed raster images from this activity's own file areas. Do not fetch external URLs.
+// Embed supported images and MP3 files from this activity. Do not fetch external URLs.
 $rendertext = static function($text, $format, $area, $itemid) use ($context, $fs, &$missingfiles) {
     $text = format_text($text ?? '', $format ?? FORMAT_HTML, [
         'context' => $context, 'filter' => false, 'para' => false,
