@@ -88,6 +88,7 @@ $viewparams = ['id' => $cm->id];
 $templatedata = [
     'title' => format_string($thinklet->name),
     'backurl' => (new moodle_url('/mod/thinklet/view.php', $viewparams))->out(false),
+    'exporturl' => (new moodle_url('/mod/thinklet/export.php', $viewparams))->out(false),
     'previewallurl' => (new moodle_url('/mod/thinklet/view.php', $viewparams + ['previewall' => 1]))->out(false),
     'previewexpandedurl' => (new moodle_url('/mod/thinklet/view.php', $viewparams + ['previewexpanded' => 1]))->out(false),
     'addbuttons' => $addbuttons,

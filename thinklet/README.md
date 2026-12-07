@@ -10,7 +10,7 @@ A Thinklet is not designed as a graded quiz. It is a compact pedagogical sequenc
 
 ## Status
 
-Version 1.0.0. Tested on Moodle 5.3 with the standard Boost theme.
+Version 1.0.2-beta. Supports Moodle 5.2.3 and later in the 5.2 branch, and Moodle 5.3.
 
 ## Main features
 
@@ -23,6 +23,7 @@ Version 1.0.0. Tested on Moodle 5.3 with the standard Boost theme.
 - English and French language files.
 - Privacy API declaration.
 - Basic backup and restore support.
+- HTML review export for block managers, including local raster images and MP3 audio. External media may still require a connection.
 
 ## Installation
 

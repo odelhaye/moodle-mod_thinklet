@@ -105,3 +105,7 @@ $string['privacy:completion'] = 'Thinklet completion records';
 $string['privacy:completion:userid'] = 'Learner identifier';
 $string['privacy:completion:thinkletid'] = 'Activity identifier';
 $string['privacy:completion:timecompleted'] = 'Completion confirmation timestamp';
+
+$string['exportreview'] = 'Export for review (HTML)';
+$string['exportnotice'] = 'Review document: feedback is displayed. External links and media may require a connection.';
+$string['exportmissingfiles'] = 'Some files could not be embedded in this export.';
