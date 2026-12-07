@@ -105,3 +105,7 @@ $string['privacy:completion'] = 'Informations sur la fin des parcours Thinklet';
 $string['privacy:completion:userid'] = 'Identifiant de l’apprenant';
 $string['privacy:completion:thinkletid'] = 'Identifiant de l’activité';
 $string['privacy:completion:timecompleted'] = 'Date de fin déclarée';
+
+$string['exportreview'] = 'Exporter pour relecture (HTML)';
+$string['exportnotice'] = 'Document de relecture : les rétroactions sont affichées. Les liens et médias externes peuvent nécessiter une connexion.';
+$string['exportmissingfiles'] = 'Certains fichiers ne peuvent pas être intégrés à cet export.';
